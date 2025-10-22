@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pageBackground">#F8F9FA</color> <!-- 浅灰背景 -->
+    <color name="titleTextColor">#2D3436</color> <!-- 标题深色 -->
+    <color name="primaryColor">#007BFF</color> <!-- 主色调（蓝色） -->
+    <color name="emptyTextColor">#6C757D</color> <!-- 空状态文字色 -->
+    <color name="titleColor">#1A1A1A</color> <!-- 标题深色 -->
+    <color name="descColor">#4A4A4A</color> <!-- 描述文本色 -->
+    <color name="dividerColor">#EEEEEE</color> <!-- 分隔线颜色 -->
+    <color name="infoColor">#888888</color> <!-- 辅助信息色 -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="gray">#666666</color>
+    <color name="white_transparent">#88FFFFFF</color>
+    <color name="white_alpha_87">#DEFFFFFF</color>
+    <color name="white_alpha_60">#99FFFFFF</color>
+    <color name="gray_light">#AAAAAA</color>
+    <color name="neon_pink">#FF2E63</color>
+    <color name="neon_cyan">#00F5D4</color>
+</resources>

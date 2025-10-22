@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.bokei">
+
+    <!-- 🔥 网络访问权限 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:usesCleartextTraffic="true"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Bokei">
+
+        <!-- 登录页面设为启动入口 -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+        <!-- 注册页面 -->
+        <activity android:name=".RegisterActivity" />
+
+        <!-- 主页面 -->
+        <activity android:name=".MainActivity" />
+
+        <!-- 🔹 播客列表页：展示所有 Podcast -->
+        <activity android:name=".PodcastListActivity" />
+
+        <!-- 🔹 节目列表页：展示某个 Podcast 的所有 Episode -->
+        <activity android:name=".EpisodeListActivity" />
+
+        <!-- 🔹 节目详情页：展示单个 Episode 的内容（文本块） -->
+        <activity android:name=".EpisodeDetailActivity" />
+
+        <!-- 新建博客 -->
+        <activity android:name=".AddPodcastActivity" />
+
+        <!-- 我的博客 -->
+        <activity android:name=".MyPodcastsActivity" />
+
+        <!-- 我的博客 -->
+        <activity android:name=".PodcastDetailActivity" />
+
+    </application>
+
+</manifest>

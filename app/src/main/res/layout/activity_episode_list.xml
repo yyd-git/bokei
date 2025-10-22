@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@drawable/bg_neon_gradient"
+    android:padding="20dp">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/gradient_appbar"
+        android:padding="12dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_time"
+            android:contentDescription="time icon"
+            android:layout_marginEnd="8dp"
+            app:tint="@android:color/white" />
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="播客列表"
+    android:textColor="@drawable/text_gradient_neon"
+    android:textSize="20sp"
+    android:textStyle="bold"
+    android:fontFamily="@font/roboto_medium"/>
+</LinearLayout>
+
+<androidx.recyclerview.widget.RecyclerView
+android:id="@+id/recyclerView"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/bg_glass_card"
+    android:clipToOutline="true"
+    android:scrollbarThumbVertical="@drawable/stroke_gradient_neon"
+    android:scrollbarSize="4dp"
+    android:scrollbarStyle="outsideOverlay"
+    android:padding="8dp"/>
+
+<TextView
+android:id="@+id/tv_empty"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:text="暂无播客数据"
+android:textColor="@drawable/text_gradient_neon"
+android:textSize="16sp"
+android:gravity="center"
+android:visibility="gone"
+android:padding="24dp"/>
+
+    </LinearLayout>
